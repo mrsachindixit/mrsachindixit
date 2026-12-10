@@ -6,9 +6,8 @@ Building practical developer tools and sharing open notes on agentic AI, distrib
 
 | Project | What it is |
 | --- | --- |
-| [**thryd**](https://github.com/mrsachindixit/thryd) | Collapsible conversational terminal UI for AI coding agents (Claude Code, Pi, OpenCode, agy) — stage folding, watchlist pins, deep regex search, Design Journey, and per-turn git undo |
+| [**thryd**](https://github.com/mrsachindixit/thryd) | Collapsible conversational terminal UI for AI coding agents (Claude Code, OpenCode, Pi, Antigravity) — stage folding, watchlist pins, deep regex search, Design Journey, and per-turn git undo |
 | [**agentixit**](https://github.com/mrsachindixit/agentixit) | Text-first teaching module on Agentic AI for practicing engineers, with runnable local-first code samples |
-| [**agenticai_coderepo**](https://github.com/mrsachindixit/agenticai_coderepo) | Hands-on local-first Agentic AI exercises built with Ollama |
 
 #### Architecture & Systems Teaching Notes
 
